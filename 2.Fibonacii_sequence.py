@@ -1,13 +1,13 @@
-from collections import Counter
-num = input("Enter a number ") 
+def Fibonacci(n) : 
+    if n==0 or n==1 : 
+        return 1 
+    else : 
+        return Fibonacci(n-1) + Fibonacci(n-2)
 
-if num==num[::-1] : 
-    print("The given number is a palindrome ")
+num = int(input("Enter the value of N ->"))
+
+if num > 0 : 
+    print("Fibinacci value is " ,end = "#")
+    print(Fibonacci(num)) 
 else : 
-    print("The given number is not a palindrome ")
-
-C = Counter(num)
-
-for i in C : 
-    print(f"{i} repeated {C[i]} times ")
-
+    print("Incorrect value ")
